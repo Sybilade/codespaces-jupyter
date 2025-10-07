@@ -1,7 +1,11 @@
-# GitHub Codespaces ♥️ Jupyter Notebooks
+# Metabolomic Analysis of NASA GeneLab Study OSD-832
+This repository contains the complete data analysis workflow for the NASA GeneLab study OSD-832, which investigates the effects of spaceflight and radiation on the metabolism of mice.
 
-Welcome to your shiny new codespace! We've got everything fired up and running for you to explore Python and Jupyter notebooks.
+## Project Goals
+- Identify metabolic changes from the effects of microgravity and different types of radiation exposure
 
-You've got a blank canvas to work on from a git perspective as well. There's a single initial commit with what you're seeing right now - where you go from here is up to you!
-
-Everything you do here is contained within this one codespace. There is no repository on GitHub yet. If and when you’re ready you can click "Publish Branch" and we’ll create your repository and push up your project. If you were just exploring then and have no further need for this code then you can simply delete your codespace and it's gone forever.
+## Data Source
+The data for this project was obtained from the official NASA GeneLab Data Repository.
+- Study: OSD-832: Effects of 5-Ion Beam Irradiation and Hindlimb Unloading on Metabolic Pathways in Plasma and Brain of Behaviorally Tested WAG/Rij Rats
+- Organism: Mus musculus (mouse)
+- Source: Plasma
