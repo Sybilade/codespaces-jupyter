@@ -7,5 +7,5 @@ This repository contains the complete data analysis workflow for the NASA GeneLa
 ## Data Source
 The data for this project was obtained from the official NASA GeneLab Data Repository.
 - Study: OSD-832: Effects of 5-Ion Beam Irradiation and Hindlimb Unloading on Metabolic Pathways in Plasma and Brain of Behaviorally Tested WAG/Rij Rats
-- Organism: Mus musculus (mouse)
+- Organism: Rattus norvegicus (rat)
 - Source: Plasma
